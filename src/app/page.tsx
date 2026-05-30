@@ -93,7 +93,7 @@ export default function LandingPage() {
           src: "http://img.b2bpic.net/free-photo/smiling-good-looking-woman-traveler-orange-jumper-carries-rucksack-wears-headband_273609-25971.jpg",          alt: "Happy traveler smiling"},
       ]}
       avatarText="Join 1000+ Happy Travelers"
-      imageSrc="http://img.b2bpic.net/free-photo/parents-holds-little-son-their-arms-lying-tent_1304-4884.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EQvjYBAPCArTQwdvB7mflwhPkj/uploaded-1780124375653-19s5c332.jpg"
       imageAlt="Scenic travel destination with people exploring"
     />
   </div>
